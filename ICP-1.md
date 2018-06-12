@@ -43,36 +43,38 @@ The following screenshots contains statements for table creation, insert and the
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/insert.PNG)
 
 
-**List the empno,ename,jobtitle,and hiredate of employee from the employee table**
+**Query 1 - List the empno,ename,jobtitle,and hiredate of employee from the employee table**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q1.PNG)
 
 
-**List the name,salary of the employees who are clerks**
+**Query 2 - List the name,salary of the employees who are clerks**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q2.PNG)
 
 
-**List the name,job,salary of every employee joined on ‘december 17,1980’**
+**Query 3 - List the name,job,salary of every employee joined on ‘december 17,1980’**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q3.PNG)
 
 
-**List name and annual salary of all the employees**
+**Query 4 - List name and annual salary of all the employees**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q4.PNG)
 
 
-**List the department name & deptno for departments having deptno>=20**
+**Query 5 - List the department name & deptno for departments having deptno>=20**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q5.PNG)
 
 
-**Display employees’ names, salary and manager values of those employees whose salary is 500 from EMP table using SELECT statement**
+**Query 6 - Display employees’ names, salary and manager values of those employees whose salary is 500 from EMP table using SELECT statement**
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q6.PNG)
 
 
-**Display enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N**
+**Query 7 - Display enames with first letter capitalized and all other letters in lowercase and length of enames whose enames start with J, A or N**
 
+Note: There is no CQL equivalent of SQL's LIKE & OR. Also there is no function to display the name in titlecase. Hence I have used the following method
+ 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP1/Documentation/q7.PNG)
