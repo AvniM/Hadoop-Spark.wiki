@@ -34,7 +34,7 @@ The input directory contains two files viz M and N. They contain the matrices to
 
 Detailed explaination is provided in the demo [video](https://www.youtube.com/watch?v=ks1UVSd5m84)
 
-I have referenced this [link](https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/) for some parts. 
+I have referred this [link](https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/) for some parts. 
 
 # Code
 
