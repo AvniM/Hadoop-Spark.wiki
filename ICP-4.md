@@ -63,15 +63,81 @@ I have installed cloudera using instructions provided by Mayanka. It contains HB
 
 # Task 2
 
+UseCase 1 :  Location
+
+**General HBase shell commands**: 
+
+--shows cluster status. Can be ‘summary’, ‘simple’, or ‘detailed’. Default is ‘summary'
+status
+
+--Output this HBase version
+version
+
+**Table Management commands**:
+
+--Describe the named table
+describe 'location'
+
+--verifies Is named table exists
+exists 'location'
+
+**Data Manipulation commands**: 
+
+--Get row or cell contents
+get 'location', '1'
+
+--Scan entire table
+scan 'location'
+
+**HBase surgery tools**: 
+
+--Trigger the cluster balancer. Returns true if balancer ran and was able to tell the region servers to unassign all the regions to balance
+balancer
+
+--Enable/Disable balancer. Returns previous balancer state
+balance_switch true
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP4/Documentation/2_11.PNG)
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP4/Documentation/2_12.PNG)
 
+UseCase 2: student_course:
+
+**General HBase shell commands**: 
+
+--Output this HBase version
+whoami
+
+--shows cluster status. Can be ‘summary’, ‘simple’, or ‘detailed’. Default is ‘summary'
+status 'simple'
+
+**Table Management commands**:
+
+--List all tables in hbase. Optional regular expression parameter could be used to filter the output
+list 'course.*' 
+
+--verifies Is named table enabled
+is_enabled 'course_student'
+
+**Data Manipulation commands**: 
+
+--Count the number of rows in a table
+count 'location'
+
+--insert value
+put 'course_student', '5', 'student:name', 'John'
+
+**HBase surgery tools**: 
+
+--Disable balancer 
+balance_switch false
+
+--Check balancer
+balancer
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP4/Documentation/2_2.PNG)
 
 
 # Demo Video: 
 
-Detailed explaination is provided in the demo [video](https://www.youtube.com/watch?v=ks1UVSd5m84)
+Detailed explaination is provided in the demo [video](https://www.youtube.com/watch?v=AQmznHO2n_k)
