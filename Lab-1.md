@@ -12,9 +12,13 @@ Name: Avni Mehta, Class Id: 10
 
 Create a map reduce program to find mutual friends for the following input
 A -> B C D
+
 B -> A C D E
+
 C -> A B D E
+
 D -> A B C E
+
 E -> B C D
 
 **Algorithm**: 
