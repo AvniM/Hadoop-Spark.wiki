@@ -132,7 +132,7 @@ Cassandra Queries:
 
 **d. Compare Cassandraand HBase for your use case. Present a table with comparison of your use case being implemented in bothNO SQL Systems.**
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab1/Documentation/t2_compare.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab1/Documentation/compare.PNG)
 
 Reference: https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahu/
 
