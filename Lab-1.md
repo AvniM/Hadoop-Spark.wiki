@@ -134,6 +134,9 @@ Cassandra Queries:
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab1/Documentation/t2_compare.PNG)
 
+Reference: https://www.linkedin.com/pulse/real-comparison-nosql-databases-hbase-cassandra-mongodb-sahu/
+
+
 
 # Demo Video: 
 
