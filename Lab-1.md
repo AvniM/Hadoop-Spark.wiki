@@ -11,6 +11,7 @@ Name: Avni Mehta, Class Id: 10
 **Objective**
 
 Create a map reduce program to find mutual friends for the following input
+
 A -> B C D
 
 B -> A C D E
