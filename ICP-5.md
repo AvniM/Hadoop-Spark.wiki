@@ -7,9 +7,9 @@ The source code contains all the commands used in this ICP.
 Name: Avni Mehta, Class Id: 10
 
 # Task Objective:
-1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
 
-2.Create Hive Tables and Perform Queries for Use Case based on OlympicsData. 
+1. Create Hive Tables and Perform Queries for Use Case based on Petrol Data. 
+2.Create Hive Tables and Perform Queries for Use Case based on Olympics Data. 
 
 
 # Task 1 
