@@ -79,9 +79,9 @@ Avg length of Restaurant Names in India (using nested built in functions)
 **Objective**
 
 For any of the given dataset, 
-1. Create a Hive Table including Complex Data Types. 
-2. Use built-in functions in your queries
-3. Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). 
+1. Create a Solr Collection including our own Field Types
+2.Perform  10  intuitive  questions  in  Dataset  (e.g.:  pattern  recognition,  topic discussion,  most  important  terms,  etc.).
+
 
 **Dataset**: 
 
@@ -137,4 +137,4 @@ I have created solr instancedir and collection. Edited the schema for the new da
 
 # Demo Video: 
 
-Detailed explanation is provided in the demo [video](https://youtu.be/a-ihI9wjGDE)
+Detailed explaination is provided in the demo [video](https://youtu.be/jPJVIpPsUOM)
