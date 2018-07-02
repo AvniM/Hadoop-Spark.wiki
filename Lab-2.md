@@ -28,49 +28,60 @@ I have created hive table with complex data type (array) for cuisine column. Cui
 **Create table**
 **Load data**
 **Describe table**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_create.PNG)
 
 
 **Query 1**
 Using Built-in function concat
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q1.PNG)
 
 **Query 2**
 Using Built-in function count
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q2.PNG)
 
 **Query 3**
 Pattern Matching
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q3.PNG)
 
 **Query 4**
 Top n from every group: sub query
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q41.PNG)
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q42.PNG)
 
 **Query 5**
 Using Built-in functions for Complex data types
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q5.PNG)
 
 **Query 6**
 complex data type condition
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q7.PNG)
 
 **Query 7**
 Word count
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q81.PNG)
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q82.PNG)
 
 **Query 8**
 Using Built-in case function
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_9.PNG)
 
 **Query 9**
 Average rating
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_10.PNG)
 
 **Query 10**
 Avg length of Restaurant Names in India (using nested built in functions)
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_11.PNG)
 
 
@@ -95,46 +106,59 @@ I have created solr instancedir and collection. Edited the schema for the new da
 **Queries:**
 
 **Generate instancedir**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_create.PNG)
 
 **Edit schema**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_edit.PNG)
 
 **Create instancedir and collection**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_create2.PNG)
 
 
 **Query 1**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q1.PNG)
 
 **Query 2**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q2.PNG)
 
 **Query 3**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q3.PNG)
 
 **Query 4**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q42.PNG)
 
 **Query 5**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q5.PNG)
 
 **Query 6**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q6.PNG)
 
 **Query 7**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q7.PNG)
 
 **Query 8**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q8.PNG)
 
 **Query 9**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q9.PNG)
 
 **Query 10**
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/s_q10.PNG)
 
 
 # Demo Video: 
 
-Detailed explaination is provided in the demo [video](https://youtu.be/jPJVIpPsUOM)
+Detailed explanation is provided in the demo [video](https://youtu.be/a-ihI9wjGDE)
