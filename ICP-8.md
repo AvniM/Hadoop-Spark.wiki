@@ -1,66 +1,50 @@
-## [Link to source code](https://github.com/AvniM/Hadoop-Spark/tree/master/ICP/ICP3/Source)
+## [Link to source code](https://github.com/AvniM/Hadoop-Spark/tree/master/ICP/ICP8/Source)
 
 ## Team Members:
 
 Name: Avni Mehta, Class Id: 10
 
 # Task Objective:
-Choose one out of the following:
-1. Matrix multiplication using map reduce
-2. BFS using map reduce
-
-I have chosen matrix multiplication.
+Use Pycharm (pyspark) to code a word count program using Spark
 
 ## Installation:
-I have installed cloudera using instructions provided by Mayanka. It contains Hadoop.
+I have installed on my windows machine.
+
+Python
+
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/python_v.PNG)
+
+Pyspark
+
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/pyspark.PNG)
+
+Pycharm project
+
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/p_new.PNG)
+
 
 # Input File 
-The input directory contains two files viz M and N. They contain the matrices to be multiplied.
+The input file consists of a simple sentence separated by space.
 
-**M matrix**
-
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/input1.PNG)
-
-**N matrix**
-
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/input2.PNG)
-
-**Simplified version** (does not get passed to the program)
-
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/input3.PNG)
-
-
-# Explaination: 
-
-Detailed explaination is provided in the demo [video](https://www.youtube.com/watch?v=ks1UVSd5m84)
-
-I have referred this [link](https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/) for some parts. 
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/wc_input.PNG)
 
 # Code
 
-The code is modularized into main program, map program and reduce program.
+2 Spark transformations - map and flatmap
+2 Spark actions - reduceByKey and saveAsTextFile
 
-**Main program**
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/wc_entire.PNG)
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/code1.PNG)
-
-**Mapper program**
-
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/code2.PNG)
-
-**Reducer program**
-
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/code3.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/wc_code.PNG)
 
 
 # Output
 
 **Output directory created**
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/project.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/wc_output.PNG)
 
-**Output file**
 
-Output contains values for rows and columns. Resultant matrix should contain 2 rows and 2 columns.
+# Demo Video
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP3/Documentation/output.PNG)
+Detailed explanation is provided in the demo [video](https://youtu.be/m59vKKdTl-U)
