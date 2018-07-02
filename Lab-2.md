@@ -54,30 +54,26 @@ Using Built-in functions for Complex data types
 
 **Query 6**
 complex data type condition
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q6.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q7.PNG)
 
 **Query 7**
 Word count
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q7.PNG)
-
-**Query 8**
-Using Built-in case function
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q81.PNG)
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/h_q82.PNG)
 
+**Query 8**
+Using Built-in case function
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_9.PNG)
+
 **Query 9**
 Average rating
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_9.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_10.PNG)
 
 **Query 10**
 Avg length of Restaurant Names in India (using nested built in functions)
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_10.PNG)
-
-**Query 11**
-Using Built-in function concat
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab2/Documentation/q_11.PNG)
 
 
 # Demo Video: 
 
-Detailed explaination is provided in the demo [video](https://youtu.be/a-ihI9wjGDE)
+Detailed explaination is provided in the demo [video](https://youtu.be/jPJVIpPsUOM)
