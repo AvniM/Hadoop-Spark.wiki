@@ -137,4 +137,4 @@ I have created solr instancedir and collection. Edited the schema for the new da
 
 # Demo Video: 
 
-Detailed explanation is provided in the demo [video](https://youtu.be/jPJVIpPsUOM)
+Detailed explanation is provided in the demo [video](https://youtu.be/a-ihI9wjGDE)
