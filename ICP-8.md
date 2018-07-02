@@ -31,6 +31,7 @@ The input file consists of a simple sentence separated by space.
 # Code
 
 2 Spark transformations - map and flatmap
+
 2 Spark actions - reduceByKey and saveAsTextFile
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP8/Documentation/wc_entire.PNG)
