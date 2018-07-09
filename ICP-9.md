@@ -15,6 +15,8 @@ Name: Avni Mehta, Class Id: 10
 
 # Code
 
+I am using PyCharm and PySpark for this assignment. The same task in Module1 ICP looks very verbose as compared to Spark programming. We have many built-in data types and functions to make this task very simple. The pyspark.mllib.linalg library offers "multiply" function for matrix. We can create various types of matrices in pyspark (RowMatrix, IndexedRowMatrix, CoordinateMatrix and BlockMatrix). Here I am creating an IndexedRowMatrix for the input. Then converting to BlockMatrix as the multiply function takes block matrix as its parameters.
+
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP9/Documentation/t1code.PNG)
 
 # Input
@@ -29,6 +31,8 @@ Name: Avni Mehta, Class Id: 10
 # Task 2:
 
 # Code
+
+The sorting is fast using Map Reduce for large scale of data. We have sorted() function in Python but this would not perform well for large amounts of data. In this task, first I am creating a tuple of (number, 1) using Map function. Then reducing it by the key. The sortByKey functions returns the result in desired sorted manner. Finally the collected RDD is converted into python list.
 
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP9/Documentation/t2code.PNG)
 
