@@ -31,7 +31,7 @@ Name: Avni Mehta, Class Id: 10
 
 # Input
 
-![](https://umkc.app.box.com/s/bn7q77tk669kmli98cnxgoovdbt3iqw2)
+![Input Data](https://umkc.app.box.com/s/bn7q77tk669kmli98cnxgoovdbt3iqw2)
 
 # Output
 
