@@ -19,11 +19,11 @@ Name: Avni Mehta, Class Id: 10
 
 Code that generates log files from lorem.txt 
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/code11.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/code12.PNG)
 
 Code that streams the generated log files to get the word count 
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/code12.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/code11.PNG)
 
 **Input**
 
@@ -33,11 +33,11 @@ Code that streams the generated log files to get the word count
 
 Output from file.py
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/input11.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/output11.PNG)
 
 Output from streaming.py
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/input12.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/output12.PNG)
 
 
 # Task 2:
@@ -54,7 +54,7 @@ Code that streams from tcp socket connection (every 1 second) to get word count
 
 **Output**
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/output3.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP12/Documentation/output2.PNG)
 
 
 # Task 3:
