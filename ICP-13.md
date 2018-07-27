@@ -27,9 +27,9 @@ Naive Bayes Algorithm - Features ( Age, Height, Weight) and Labels (Season)
 
 Naive Bayes Algorithm - Features (BMI) and Labels (Season)
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP13/Documentation/nb2_code1.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP13/Documentation/nb2_output1.PNG)
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP13/Documentation/nb2_code2.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/ICP/ICP13/Documentation/nb2_output2.PNG)
 
 
 Decision Tree Algorithm - Features (Age, Height, Weight) and Labels (Season)
