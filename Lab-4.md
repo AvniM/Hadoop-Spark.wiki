@@ -56,17 +56,17 @@ Random Forest: Input (Season when absent, distance from work, children) and Outp
 
 Naive Bayes:
 
-https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/nb_output.PNG
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/nb_output.PNG)
 
 
 Decision Tree:
 
-https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/dt_output.PNG
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/df_output.PNG)
 
 
 Random Forest:
 
-https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/rf_output.PNG
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/rf_output.PNG)
 
 
 # Task 2 :
@@ -103,4 +103,4 @@ Word-Count:
 
 # Demo Video: 
 
-Detailed explaination is provided in the demo [video](https://youtu.be/F-UGGMTqp_c)
+Detailed explanation is provided in the demo [video](https://youtu.be/F-UGGMTqp_c)
