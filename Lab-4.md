@@ -1,7 +1,5 @@
 ## [Link to source code](https://github.com/AvniM/Hadoop-Spark/tree/master/Lab/Lab4/Source)
 
-The source code contains code for Task 1 and all the commands used for Task 2.
-
 ## Team Members:
 
 Name: Avni Mehta, Class Id: 10
@@ -61,12 +59,12 @@ Naive Bayes:
 
 Decision Tree:
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/df_output.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/dt_output.PNG)
 
 
 Random Forest:
 
-![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/rf_output.PNG)
+![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/rf_ouput.PNG)
 
 
 # Task 2 :
