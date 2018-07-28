@@ -67,6 +67,18 @@ Random Forest:
 ![](https://github.com/AvniM/Hadoop-Spark/blob/master/Lab/Lab4/Documentation/rf_ouput.PNG)
 
 
+**Reason Why One Algorithm Performs Better**
+The case for given set of input and output parameters, 
+Naive Bayes accuracy = ~41 %
+Decision Tree accuracy = ~97 %
+Random Forest accuracy = ~94 %
+
+Decision trees and Random Forest performs better than Naive Bayes : in almost all the cases
+
+Random Forest is an ensemble method that boots the performance of other models (like Decision Tree) when those other models don't perform well.
+
+However Decision Tree already gave high accuracy of 97%. If not careful, Ensemble methods (random forest) easily suffer from overfitting. In this particular case, Random Forest suffered from overfitting and hence Decision Tree performed the best of all models.  
+
 # Task 2 :
 
 **Objective**
