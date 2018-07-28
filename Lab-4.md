@@ -102,3 +102,9 @@ Word-Count:
 # Demo Video: 
 
 Detailed explanation is provided in the demo [video](https://youtu.be/F-UGGMTqp_c)
+
+# References:
+
+http://www.awesomestats.in/spark-twitter-stream/
+
+https://www.linkedin.com/pulse/apache-spark-streaming-twitter-python-laurent-weichberger/
